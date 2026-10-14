@@ -160,7 +160,10 @@ public class PaintSurface extends JComponent {
             g2.draw(shape.getShape(startDrag, endDrag));
         }
     }
-
+    public void clearShapes() {
+        shapes.clear();
+        repaint();
+    }
     // Даний метод відображає фон поверхні (сітка)
     private void paintBackgroundGrid(Graphics2D g2) {
         // Сітка матиме сірий колір
